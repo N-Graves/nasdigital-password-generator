@@ -1,5 +1,7 @@
 # nasdigital-password-generator
 
+[![CI](https://github.com/N-Graves/nasdigital-password-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/nasdigital-password-generator/actions/workflows/ci.yml)
+
 Set a length, pick which characters are allowed, get a password. It is generated on your own device
 by the browser's own cryptographic random number generator, and it is never sent anywhere and never
 stored.
