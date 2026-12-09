@@ -7,6 +7,21 @@ stored.
 Built for [nasdigital.co.uk](https://nasdigital.co.uk) as a drop-in artefact: one IIFE, one
 stylesheet, and a demo page.
 
+## Run it locally
+
+Needs Node.js 20 or newer and git.
+
+```bash
+git clone https://github.com/N-Graves/nasdigital-password-generator.git
+cd nasdigital-password-generator
+npm ci
+npm run demo
+```
+
+Then open http://localhost:4180/demo/ . The demo page is `demo/index.html`, served with the freshly built files from `dist/`.
+
+To use it on your own site, run `npm run build`, copy the contents of `dist/` to your site, and add the markup described under Integration below.
+
 ## The one that makes it different: a number, not a meter
 
 Weak/Medium/Strong meters mislead in both directions. A long dictionary phrase scores well on
@@ -145,6 +160,16 @@ One honest limit: the clipboard write reports success from the browser, and read
 the contents requires a permission a page is not granted. The write not rejecting is as far as
 verification goes from inside the page.
 
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Build into `dist/` |
+| `npm run test` | Run the tests |
+| `npm run lint` | Type-check (`tsc --noEmit`) |
+| `npm run smoke` | Build, then run the smoke check against the built output |
+| `npm run demo` | Build, then serve the demo page locally |
+
 ## Testing
 
 ```bash
@@ -168,6 +193,10 @@ the index tripwire.
 
 [`@nasdigitaluk/withnate-tool-core`](https://github.com/N-Graves/withnate-tool-core) for `mount` and
 `copyText`. Everything else is in this repository.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change, and [SECURITY.md](SECURITY.md) for reporting a vulnerability privately. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 
